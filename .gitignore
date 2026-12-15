@@ -1,0 +1,30 @@
+
+# virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# dataset (large; not needed to run the app)
+reviews.csv
+*.csv
+
+# secrets
+.env
+.streamlit/secrets.toml
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs and temp files
+*.log
+*.tmp
